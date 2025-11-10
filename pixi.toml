@@ -1,0 +1,13 @@
+[workspace]
+authors = ["tangentstorm <michal.wallace@gmail.com>"]
+channels = ["https://conda.modular.com/max-nightly", "conda-forge"]
+name = "kgpu"
+platforms = ["osx-arm64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+mojo = ">=0.25.7.0.dev2025110705,<0.26"
+max = ">=25.7.0.dev2025110705,<26"
+pytorch = ">=2.8.0,<3"
